@@ -1,0 +1,7 @@
+streamlit
+plotly
+numpy
+scipy
+sgp4
+requests
+matplotlib
